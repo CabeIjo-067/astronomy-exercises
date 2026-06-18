@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Astronomi - Spektroskopi dan Radiasi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="header-title">
+                    <i class="fas fa-star"></i>
+                    <h1>Latihan Astronomi</h1>
+                    <p>Spektroskopi, Radiasi, dan Properti Bintang</p>
+                </div>
+                <div class="header-controls">
+                    <button id="constantsBtn" class="btn-constants">
+                        <i class="fas fa-calculator"></i> Konstanta
+                    </button>
+                    <button id="themeBtn" class="btn-theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Constants Modal -->
+        <div id="constantsModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Konstanta yang Umum Digunakan</h2>
+                <div class="constants-grid">
+                    <div class="constant-item">
+                        <h3>Konstanta Wien (b)</h3>
+                        <p class="constant-value">2.898 × 10⁻³ m·K</p>
+                    </div>
+                    <div class="constant-item">
+                        <h3>Kecepatan Cahaya (c)</h3>
+                        <p class="constant-value">3 × 10⁸ m/s</p>
+                    </div>
+                    <div class="constant-item">
+                        <h3>Konstanta Planck (h)</h3>
+                        <p class="constant-value">6.626 × 10⁻³⁴ J·s</p>
+                    </div>
+                    <div class="constant-item">
+                        <h3>Stefan-Boltzmann (σ)</h3>
+                        <p class="constant-value">5.67 × 10⁻⁸ W/(m²K⁴)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="tab1">
+                <i class="fas fa-wave-square"></i> Hukum Wien
+            </button>
+            <button class="tab-btn" data-tab="tab2">
+                <i class="fas fa-sliders-h"></i> Spektroskopi
+            </button>
+            <button class="tab-btn" data-tab="tab3">
+                <i class="fas fa-lightbulb"></i> Luminositas
+            </button>
+            <button class="tab-btn" data-tab="tab4">
+                <i class="fas fa-chart-bar"></i> Magnitudo
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tab 1: Hukum Wien -->
+            <section id="tab1" class="tab-content active">
+                <h2>Bagian 1: Hukum Wien (10 Soal)</h2>
+                <div class="questions-container" id="wien-questions"></div>
+            </section>
+
+            <!-- Tab 2: Spektroskopi -->
+            <section id="tab2" class="tab-content">
+                <h2>Bagian 2: Spektroskopi dan Gelombang EM (10 Soal)</h2>
+                <div class="questions-container" id="spektro-questions"></div>
+            </section>
+
+            <!-- Tab 3: Luminositas -->
+            <section id="tab3" class="tab-content">
+                <h2>Bagian 3: Luminositas dan Fluks (10 Soal)</h2>
+                <div class="questions-container" id="lumi-questions"></div>
+            </section>
+
+            <!-- Tab 4: Magnitudo -->
+            <section id="tab4" class="tab-content">
+                <h2>Bagian 4: Magnitudo (10 Soal)</h2>
+                <div class="questions-container" id="mag-questions"></div>
+            </section>
+        </main>
+
+        <!-- Footer with Progress -->
+        <footer class="footer">
+            <div class="progress-info">
+                <div class="progress-stats">
+                    <span><i class="fas fa-tasks"></i> Total Soal: <strong id="totalQuestions">0</strong></span>
+                    <span><i class="fas fa-check-circle"></i> Terjawab: <strong id="answeredQuestions">0</strong></span>
+                    <span><i class="fas fa-percentage"></i> Penguasaan: <strong id="masteryPercent">0</strong>%</span>
+                </div>
+                <button id="resetBtn" class="btn-reset">
+                    <i class="fas fa-redo"></i> Reset Semua
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
